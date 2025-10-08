@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Table</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f3f9;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+    }
+    .pricing-container {
+      display: flex;
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      text-align: center;
+      width: 280px;
+      padding: 30px 20px;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 24px;
+      color: #333;
+    }
+    .card p {
+      color: #777;
+      margin: 5px 0 20px;
+    }
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .price span {
+      font-size: 16px;
+      font-weight: normal;
+      color: #333;
+    }
+    .features {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .features li {
+      margin: 8px 0;
+      color: #555;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 25px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #fff;
+    }
+    .personal .price { color: #6c63ff; }
+    .personal .btn { background: #6c63ff; }
+    .business .price { color: #ff6f61; }
+    .business .btn { background: #ff6f61; }
+    .enterprise .price { color: #6c63ff; }
+    .enterprise .btn { background: #6c63ff; }
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+  <div class="pricing-container">
+    
+    <div class="card personal">
+      <h2>Personal</h2>
+      <p>We Think Ahead</p>
+      <div class="price">$29 <span>/month</span></div>
+      <ul class="features">
+        <li>Mobile-Optimized</li>
+        <li>Free Custom Domain</li>
+        <li>Best Web Hosting</li>
+        <li>Outstanding Support Team</li>
+        <li>Our Happy Customers</li>
+        <img src="image3.png" alt="image">
+      </ul>
+      <a href="#" class="btn">READ MORE</a>
+    </div>
+
+    <div class="card business">
+      <h2>Business</h2>
+      <p>Special Offer</p>
+      <div class="price">$38 <span>/month</span></div>
+      <ul class="features">
+        <li>Mobile-Optimized</li>
+        <li>Free Custom Domain</li>
+        <li>Best Web Hosting</li>
+        <li>Outstanding Support Team</li>
+        <li>Our Happy Customers</li>
+        <img src="image4.png" alt="image">
+      </ul>
+      <a href="#" class="btn">READ MORE</a>
+    </div>
+
+    <div class="card enterprise">
+      <h2>Enterprise</h2>
+      <p>Our Best Solution</p>
+      <div class="price">$75 <span>/month</span></div>
+      <ul class="features">
+        <li>Mobile-Optimized</li>
+        <li>Free Custom Domain</li>
+        <li>Best Web Hosting</li>
+        <li>Outstanding Support Team</li>
+        <li>Our Happy Customers</li>
+        <img src="image5.png" alt="image">
+      </ul>
+      <a href="#" class="btn">READ MORE</a>
+    </div>
+
+  </div>
+</body>
+</html>

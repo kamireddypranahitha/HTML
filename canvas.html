@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>canvas</title>
+    </head>
+    <body>
+         <canvas id="myCanvas" width="800" height="600" style="border:2px solid blue;"></canvas>
+         <script>
+            var canvas=document.getElementById("myCanvas");
+            var c=canvas.getContext("2d");
+            c.fillStyle = "red";
+            c.fillRect(100, 60, 150, 80);
+            c.beginPath();
+            c.moveTo(200, 200);
+            c.lineTo(400, 400);
+            c.strokeStyle = "black";
+            c.lineWidth = 4;
+            c.stroke();
+            c.beginPath();
+            c.arc(500, 200, 100, 0, 2 * Math.PI);
+            c.fillStyle = "pink";
+            c.fill();
+            c.strokeStyle = "purple";
+            c.stroke();
+            c.font = "bold 28px Verdana";
+            c.fillStyle = "purple";
+            c.fillText("Hello Canvas", 250, 50);
+            c.font = "30px Arial";
+            c.strokeStyle = "orange";
+            c.strokeText("canvas", 250, 200);
+            c.beginPath();
+            c.moveTo(700, 20);
+            c.lineTo(750, 120);
+            c.lineTo(650, 120);
+            c.closePath();
+            c.fillStyle = "yellow";
+            c.fill();
+         </script>
+    </body>
+</html>
